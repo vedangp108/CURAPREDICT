@@ -1,0 +1,81 @@
+# ═════════════════════════════════════════════════════════════════
+# CORE DJANGO & REST API
+# ═════════════════════════════════════════════════════════════════
+Django==5.0.1
+djangorestframework==3.14.0
+django-cors-headers==4.3.1
+djangorestframework-simplejwt==5.3.1
+drf-spectacular==0.27.0  # API documentation
+django-filter==24.1  # Enhanced filtering
+
+# ═════════════════════════════════════════════════════════════════
+# DATABASE & CACHING
+# ═════════════════════════════════════════════════════════════════
+psycopg2-binary==2.9.9  # PostgreSQL adapter
+redis==5.0.1  # Redis client
+django-redis==5.4.0  # Redis cache backend
+django-db-connection-pool==1.3.0  # Connection pooling
+
+# ═════════════════════════════════════════════════════════════════
+# ASYNC TASKS & SCHEDULING
+# ═════════════════════════════════════════════════════════════════
+celery==5.3.4  # Async task queue
+django-celery-beat==2.5.0  # Periodic tasks
+django-celery-results==2.5.1  # Task result backend
+
+# ═════════════════════════════════════════════════════════════════
+# SECURITY & VALIDATION
+# ═════════════════════════════════════════════════════════════════
+django-ratelimit==4.1.0  # Rate limiting
+python-decouple==3.8  # Environment variables
+cryptography==41.0.7  # Encryption utilities
+django-cors-headers==4.3.1  # CORS support
+
+# ═════════════════════════════════════════════════════════════════
+# ML & DATA PROCESSING
+# ═════════════════════════════════════════════════════════════════
+scikit-learn==1.3.2
+pandas==2.1.3
+numpy==1.26.2
+xgboost==2.0.3
+torch==2.1.1
+torchvision==0.16.1
+joblib==1.3.2
+shap==0.44.1  # SHAP explainability
+
+# ═════════════════════════════════════════════════════════════════
+# MEDICAL IMAGING
+# ═════════════════════════════════════════════════════════════════
+pydicom==2.4.1  # DICOM file handling
+Pillow==10.1.0  # Image processing
+opencv-python-headless==4.8.1.78  # Computer vision
+
+# ═════════════════════════════════════════════════════════════════
+# DOCUMENT & REPORT GENERATION
+# ═════════════════════════════════════════════════════════════════
+reportlab==4.0.9  # PDF generation
+openpyxl==3.11.0  # Excel generation
+weasyprint==60.1  # HTML to PDF
+
+# ═════════════════════════════════════════════════════════════════
+# LOGGING & MONITORING
+# ═════════════════════════════════════════════════════════════════
+python-json-logger==2.0.7  # JSON logging
+sentry-sdk==1.39.1  # Error tracking
+django-extensions==3.2.3  # Admin enhancements
+
+# ═════════════════════════════════════════════════════════════════
+# DEVELOPMENT & TESTING
+# ═════════════════════════════════════════════════════════════════
+pytest==7.4.3
+pytest-django==4.7.0
+pytest-cov==4.1.0
+factory-boy==3.3.0  # Test data factories
+django-debug-toolbar==4.2.0  # Development toolbar
+
+# ═════════════════════════════════════════════════════════════════
+# DEPLOYMENT & WSGI
+# ═════════════════════════════════════════════════════════════════
+gunicorn==21.2.0  # Production WSGI server
+whitenoise==6.6.0  # Static files serving
+python-dotenv==1.0.0  # .env file support

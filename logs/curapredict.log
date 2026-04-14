@@ -1,0 +1,287 @@
+INFO 2026-04-08 21:56:17,161 autoreload 19580 21372 Watching for file changes with StatReloader
+INFO 2026-04-08 22:00:25,649 basehttp 19580 11940 "OPTIONS /api/register/ HTTP/1.1" 200 0
+INFO 2026-04-08 22:00:25,665 middleware 19580 11940 {"event": "request_received", "method": "POST", "path": "/api/register/", "query_string": "", "user": "AnonymousUser", "ip_address": "127.0.0.1", "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"}
+INFO 2026-04-08 22:00:26,325 middleware 19580 11940 {"event": "request_completed", "method": "POST", "path": "/api/register/", "status_code": 201, "duration_ms": 659.53, "db_queries": 2, "user": "AnonymousUser", "ip_address": "127.0.0.1"}
+INFO 2026-04-08 22:00:26,333 basehttp 19580 11940 "POST /api/register/ HTTP/1.1" 201 43
+INFO 2026-04-08 22:00:31,180 basehttp 19580 11940 "OPTIONS /api/token/ HTTP/1.1" 200 0
+INFO 2026-04-08 22:00:31,181 middleware 19580 11940 {"event": "request_received", "method": "POST", "path": "/api/token/", "query_string": "", "user": "AnonymousUser", "ip_address": "127.0.0.1", "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"}
+INFO 2026-04-08 22:00:31,943 middleware 19580 11940 {"event": "request_completed", "method": "POST", "path": "/api/token/", "status_code": 200, "duration_ms": 761.41, "db_queries": 2, "user": "AnonymousUser", "ip_address": "127.0.0.1"}
+INFO 2026-04-08 22:00:31,946 basehttp 19580 11940 "POST /api/token/ HTTP/1.1" 200 483
+INFO 2026-04-08 22:00:31,957 basehttp 19580 11940 "OPTIONS /api/me/ HTTP/1.1" 200 0
+INFO 2026-04-08 22:00:31,963 middleware 19580 11940 {"event": "request_received", "method": "GET", "path": "/api/me/", "query_string": "", "user": "AnonymousUser", "ip_address": "127.0.0.1", "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"}
+INFO 2026-04-08 22:00:31,973 middleware 19580 11940 {"event": "request_completed", "method": "GET", "path": "/api/me/", "status_code": 200, "duration_ms": 10.21, "db_queries": 1, "user": " (Doctor)", "ip_address": "127.0.0.1"}
+INFO 2026-04-08 22:00:31,976 basehttp 19580 11940 "GET /api/me/ HTTP/1.1" 200 34
+INFO 2026-04-08 22:00:32,159 middleware 19580 11940 {"event": "request_received", "method": "GET", "path": "/api/me/", "query_string": "", "user": "AnonymousUser", "ip_address": "127.0.0.1", "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"}
+INFO 2026-04-08 22:00:32,179 middleware 19580 11940 {"event": "request_completed", "method": "GET", "path": "/api/me/", "status_code": 200, "duration_ms": 20.3, "db_queries": 1, "user": " (Doctor)", "ip_address": "127.0.0.1"}
+INFO 2026-04-08 22:00:32,186 basehttp 19580 11940 "GET /api/me/ HTTP/1.1" 200 34
+INFO 2026-04-08 22:00:32,193 middleware 19580 11940 {"event": "request_received", "method": "GET", "path": "/api/me/", "query_string": "", "user": "AnonymousUser", "ip_address": "127.0.0.1", "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"}
+INFO 2026-04-08 22:00:32,206 middleware 19580 11940 {"event": "request_completed", "method": "GET", "path": "/api/me/", "status_code": 200, "duration_ms": 12.44, "db_queries": 1, "user": " (Doctor)", "ip_address": "127.0.0.1"}
+INFO 2026-04-08 22:00:32,215 basehttp 19580 11940 "GET /api/me/ HTTP/1.1" 200 34
+INFO 2026-04-08 22:00:38,310 middleware 19580 11940 {"event": "request_received", "method": "POST", "path": "/api/token/", "query_string": "", "user": "AnonymousUser", "ip_address": "127.0.0.1", "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"}
+INFO 2026-04-08 22:00:38,984 middleware 19580 11940 {"event": "request_completed", "method": "POST", "path": "/api/token/", "status_code": 200, "duration_ms": 673.93, "db_queries": 2, "user": "AnonymousUser", "ip_address": "127.0.0.1"}
+INFO 2026-04-08 22:00:38,988 basehttp 19580 11940 "POST /api/token/ HTTP/1.1" 200 483
+INFO 2026-04-08 22:00:38,996 middleware 19580 11940 {"event": "request_received", "method": "GET", "path": "/api/me/", "query_string": "", "user": "AnonymousUser", "ip_address": "127.0.0.1", "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"}
+INFO 2026-04-08 22:00:39,012 middleware 19580 11940 {"event": "request_completed", "method": "GET", "path": "/api/me/", "status_code": 200, "duration_ms": 16.33, "db_queries": 1, "user": " (Doctor)", "ip_address": "127.0.0.1"}
+INFO 2026-04-08 22:00:39,019 basehttp 19580 11940 "GET /api/me/ HTTP/1.1" 200 34
+INFO 2026-04-08 22:00:39,106 middleware 19580 11940 {"event": "request_received", "method": "GET", "path": "/api/me/", "query_string": "", "user": "AnonymousUser", "ip_address": "127.0.0.1", "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"}
+INFO 2026-04-08 22:00:39,112 middleware 19580 11940 {"event": "request_completed", "method": "GET", "path": "/api/me/", "status_code": 200, "duration_ms": 6.05, "db_queries": 1, "user": " (Doctor)", "ip_address": "127.0.0.1"}
+INFO 2026-04-08 22:00:39,118 basehttp 19580 11940 "GET /api/me/ HTTP/1.1" 200 34
+INFO 2026-04-08 22:00:39,130 middleware 19580 11940 {"event": "request_received", "method": "GET", "path": "/api/me/", "query_string": "", "user": "AnonymousUser", "ip_address": "127.0.0.1", "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"}
+INFO 2026-04-08 22:00:39,145 middleware 19580 11940 {"event": "request_completed", "method": "GET", "path": "/api/me/", "status_code": 200, "duration_ms": 16.95, "db_queries": 1, "user": " (Doctor)", "ip_address": "127.0.0.1"}
+INFO 2026-04-08 22:00:39,151 basehttp 19580 11940 "GET /api/me/ HTTP/1.1" 200 34
+INFO 2026-04-08 22:00:50,962 basehttp 19580 11940 "OPTIONS /api/history/ HTTP/1.1" 200 0
+INFO 2026-04-08 22:00:50,963 basehttp 19580 19980 "OPTIONS /api/history/ HTTP/1.1" 200 0
+INFO 2026-04-08 22:00:50,968 middleware 19580 19980 {"event": "request_received", "method": "GET", "path": "/api/history/", "query_string": "", "user": "AnonymousUser", "ip_address": "127.0.0.1", "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"}
+ERROR 2026-04-08 22:00:51,088 exceptions 19580 19980 Exception in prediction_history: Cannot resolve keyword 'timestamp' into field. Choices are: algorithm_type, confidence_score, created_at, dicom_file, doctor, doctor_id, feature_importance, features_json, id, image_file, ip_address, is_outlier, is_reviewed, model_version, outlier_score, patient, patient_id, prediction_result, prediction_type, probability, report, review_notes, reviewed_at, reviewed_by, reviewed_by_id, risk_category, shap_values, updated_at, user_agent
+Traceback (most recent call last):
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\rest_framework\decorators.py", line 50, in handler
+    return func(*args, **kwargs)
+  File "C:\Users\Vedang Pujari\OneDrive\Desktop\CURAPREDICT\api\views.py", line 185, in prediction_history
+    logs = PredictionLog.objects.all().order_by('-timestamp')[:20]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\django\db\models\query.py", line 1699, in order_by
+    obj.query.add_ordering(*field_names)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\django\db\models\sql\query.py", line 2242, in add_ordering
+    self.names_to_path(item.split(LOOKUP_SEP), self.model._meta)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\django\db\models\sql\query.py", line 1761, in names_to_path
+    raise FieldError(
+    ...<2 lines>...
+    )
+django.core.exceptions.FieldError: Cannot resolve keyword 'timestamp' into field. Choices are: algorithm_type, confidence_score, created_at, dicom_file, doctor, doctor_id, feature_importance, features_json, id, image_file, ip_address, is_outlier, is_reviewed, model_version, outlier_score, patient, patient_id, prediction_result, prediction_type, probability, report, review_notes, reviewed_at, reviewed_by, reviewed_by_id, risk_category, shap_values, updated_at, user_agent
+ERROR 2026-04-08 22:00:51,279 middleware 19580 19980 {"event": "exception_occurred", "exception_type": "FieldError", "exception_message": "Cannot resolve keyword 'timestamp' into field. Choices are: algorithm_type, confidence_score, created_at, dicom_file, doctor, doctor_id, feature_importance, features_json, id, image_file, ip_address, is_outlier, is_reviewed, model_version, outlier_score, patient, patient_id, prediction_result, prediction_type, probability, report, review_notes, reviewed_at, reviewed_by, reviewed_by_id, risk_category, shap_values, updated_at, user_agent", "method": "GET", "path": "/api/history/", "user": " (Doctor)", "ip_address": "127.0.0.1"}
+Traceback (most recent call last):
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\rest_framework\views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\rest_framework\views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\rest_framework\views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\rest_framework\decorators.py", line 50, in handler
+    return func(*args, **kwargs)
+  File "C:\Users\Vedang Pujari\OneDrive\Desktop\CURAPREDICT\api\views.py", line 185, in prediction_history
+    logs = PredictionLog.objects.all().order_by('-timestamp')[:20]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\django\db\models\query.py", line 1699, in order_by
+    obj.query.add_ordering(*field_names)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\django\db\models\sql\query.py", line 2242, in add_ordering
+    self.names_to_path(item.split(LOOKUP_SEP), self.model._meta)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\django\db\models\sql\query.py", line 1761, in names_to_path
+    raise FieldError(
+    ...<2 lines>...
+    )
+django.core.exceptions.FieldError: Cannot resolve keyword 'timestamp' into field. Choices are: algorithm_type, confidence_score, created_at, dicom_file, doctor, doctor_id, feature_importance, features_json, id, image_file, ip_address, is_outlier, is_reviewed, model_version, outlier_score, patient, patient_id, prediction_result, prediction_type, probability, report, review_notes, reviewed_at, reviewed_by, reviewed_by_id, risk_category, shap_values, updated_at, user_agent
+INFO 2026-04-08 22:00:51,387 middleware 19580 19980 {"event": "request_completed", "method": "GET", "path": "/api/history/", "status_code": 500, "duration_ms": 419.32, "db_queries": 1, "user": " (Doctor)", "ip_address": "127.0.0.1"}
+ERROR 2026-04-08 22:00:51,389 basehttp 19580 19980 "GET /api/history/ HTTP/1.1" 500 509
+INFO 2026-04-08 22:00:51,391 middleware 19580 19980 {"event": "request_received", "method": "GET", "path": "/api/history/", "query_string": "", "user": "AnonymousUser", "ip_address": "127.0.0.1", "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"}
+ERROR 2026-04-08 22:00:51,395 exceptions 19580 19980 Exception in prediction_history: Cannot resolve keyword 'timestamp' into field. Choices are: algorithm_type, confidence_score, created_at, dicom_file, doctor, doctor_id, feature_importance, features_json, id, image_file, ip_address, is_outlier, is_reviewed, model_version, outlier_score, patient, patient_id, prediction_result, prediction_type, probability, report, review_notes, reviewed_at, reviewed_by, reviewed_by_id, risk_category, shap_values, updated_at, user_agent
+Traceback (most recent call last):
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\rest_framework\decorators.py", line 50, in handler
+    return func(*args, **kwargs)
+  File "C:\Users\Vedang Pujari\OneDrive\Desktop\CURAPREDICT\api\views.py", line 185, in prediction_history
+    logs = PredictionLog.objects.all().order_by('-timestamp')[:20]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\django\db\models\query.py", line 1699, in order_by
+    obj.query.add_ordering(*field_names)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\django\db\models\sql\query.py", line 2242, in add_ordering
+    self.names_to_path(item.split(LOOKUP_SEP), self.model._meta)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\django\db\models\sql\query.py", line 1761, in names_to_path
+    raise FieldError(
+    ...<2 lines>...
+    )
+django.core.exceptions.FieldError: Cannot resolve keyword 'timestamp' into field. Choices are: algorithm_type, confidence_score, created_at, dicom_file, doctor, doctor_id, feature_importance, features_json, id, image_file, ip_address, is_outlier, is_reviewed, model_version, outlier_score, patient, patient_id, prediction_result, prediction_type, probability, report, review_notes, reviewed_at, reviewed_by, reviewed_by_id, risk_category, shap_values, updated_at, user_agent
+ERROR 2026-04-08 22:00:51,399 middleware 19580 19980 {"event": "exception_occurred", "exception_type": "FieldError", "exception_message": "Cannot resolve keyword 'timestamp' into field. Choices are: algorithm_type, confidence_score, created_at, dicom_file, doctor, doctor_id, feature_importance, features_json, id, image_file, ip_address, is_outlier, is_reviewed, model_version, outlier_score, patient, patient_id, prediction_result, prediction_type, probability, report, review_notes, reviewed_at, reviewed_by, reviewed_by_id, risk_category, shap_values, updated_at, user_agent", "method": "GET", "path": "/api/history/", "user": " (Doctor)", "ip_address": "127.0.0.1"}
+Traceback (most recent call last):
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\rest_framework\views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\rest_framework\views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\rest_framework\views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\rest_framework\decorators.py", line 50, in handler
+    return func(*args, **kwargs)
+  File "C:\Users\Vedang Pujari\OneDrive\Desktop\CURAPREDICT\api\views.py", line 185, in prediction_history
+    logs = PredictionLog.objects.all().order_by('-timestamp')[:20]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\django\db\models\query.py", line 1699, in order_by
+    obj.query.add_ordering(*field_names)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\django\db\models\sql\query.py", line 2242, in add_ordering
+    self.names_to_path(item.split(LOOKUP_SEP), self.model._meta)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\django\db\models\sql\query.py", line 1761, in names_to_path
+    raise FieldError(
+    ...<2 lines>...
+    )
+django.core.exceptions.FieldError: Cannot resolve keyword 'timestamp' into field. Choices are: algorithm_type, confidence_score, created_at, dicom_file, doctor, doctor_id, feature_importance, features_json, id, image_file, ip_address, is_outlier, is_reviewed, model_version, outlier_score, patient, patient_id, prediction_result, prediction_type, probability, report, review_notes, reviewed_at, reviewed_by, reviewed_by_id, risk_category, shap_values, updated_at, user_agent
+INFO 2026-04-08 22:00:51,405 middleware 19580 19980 {"event": "request_completed", "method": "GET", "path": "/api/history/", "status_code": 500, "duration_ms": 14.71, "db_queries": 1, "user": " (Doctor)", "ip_address": "127.0.0.1"}
+ERROR 2026-04-08 22:00:51,409 basehttp 19580 19980 "GET /api/history/ HTTP/1.1" 500 509
+INFO 2026-04-08 22:01:24,425 middleware 19580 19980 {"event": "request_received", "method": "POST", "path": "/api/register/", "query_string": "", "user": "AnonymousUser", "ip_address": "127.0.0.1", "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"}
+INFO 2026-04-08 22:01:25,033 middleware 19580 19980 {"event": "request_completed", "method": "POST", "path": "/api/register/", "status_code": 201, "duration_ms": 608.3, "db_queries": 2, "user": "AnonymousUser", "ip_address": "127.0.0.1"}
+INFO 2026-04-08 22:01:25,042 basehttp 19580 19980 "POST /api/register/ HTTP/1.1" 201 43
+INFO 2026-04-08 22:01:28,879 middleware 19580 19980 {"event": "request_received", "method": "POST", "path": "/api/token/", "query_string": "", "user": "AnonymousUser", "ip_address": "127.0.0.1", "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"}
+INFO 2026-04-08 22:01:29,548 middleware 19580 19980 {"event": "request_completed", "method": "POST", "path": "/api/token/", "status_code": 200, "duration_ms": 669.31, "db_queries": 2, "user": "AnonymousUser", "ip_address": "127.0.0.1"}
+INFO 2026-04-08 22:01:29,554 basehttp 19580 19980 "POST /api/token/ HTTP/1.1" 200 483
+INFO 2026-04-08 22:01:29,564 middleware 19580 19980 {"event": "request_received", "method": "GET", "path": "/api/me/", "query_string": "", "user": "AnonymousUser", "ip_address": "127.0.0.1", "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"}
+INFO 2026-04-08 22:01:29,586 middleware 19580 19980 {"event": "request_completed", "method": "GET", "path": "/api/me/", "status_code": 200, "duration_ms": 21.67, "db_queries": 1, "user": " (User)", "ip_address": "127.0.0.1"}
+INFO 2026-04-08 22:01:29,599 basehttp 19580 19980 "GET /api/me/ HTTP/1.1" 200 32
+INFO 2026-04-08 22:01:29,691 middleware 19580 19980 {"event": "request_received", "method": "GET", "path": "/api/me/", "query_string": "", "user": "AnonymousUser", "ip_address": "127.0.0.1", "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"}
+INFO 2026-04-08 22:01:29,696 middleware 19580 19980 {"event": "request_completed", "method": "GET", "path": "/api/me/", "status_code": 200, "duration_ms": 4.71, "db_queries": 1, "user": " (User)", "ip_address": "127.0.0.1"}
+INFO 2026-04-08 22:01:29,700 basehttp 19580 19980 "GET /api/me/ HTTP/1.1" 200 32
+INFO 2026-04-08 22:01:29,712 middleware 19580 19980 {"event": "request_received", "method": "GET", "path": "/api/me/", "query_string": "", "user": "AnonymousUser", "ip_address": "127.0.0.1", "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"}
+INFO 2026-04-08 22:01:29,729 middleware 19580 19980 {"event": "request_completed", "method": "GET", "path": "/api/me/", "status_code": 200, "duration_ms": 16.64, "db_queries": 1, "user": " (User)", "ip_address": "127.0.0.1"}
+INFO 2026-04-08 22:01:29,737 basehttp 19580 19980 "GET /api/me/ HTTP/1.1" 200 32
+INFO 2026-04-08 22:01:33,434 middleware 19580 19980 {"event": "request_received", "method": "GET", "path": "/api/history/", "query_string": "", "user": "AnonymousUser", "ip_address": "127.0.0.1", "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"}
+ERROR 2026-04-08 22:01:33,439 exceptions 19580 19980 Exception in prediction_history: Cannot resolve keyword 'timestamp' into field. Choices are: algorithm_type, confidence_score, created_at, dicom_file, doctor, doctor_id, feature_importance, features_json, id, image_file, ip_address, is_outlier, is_reviewed, model_version, outlier_score, patient, patient_id, prediction_result, prediction_type, probability, report, review_notes, reviewed_at, reviewed_by, reviewed_by_id, risk_category, shap_values, updated_at, user_agent
+Traceback (most recent call last):
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\rest_framework\decorators.py", line 50, in handler
+    return func(*args, **kwargs)
+  File "C:\Users\Vedang Pujari\OneDrive\Desktop\CURAPREDICT\api\views.py", line 185, in prediction_history
+    logs = PredictionLog.objects.all().order_by('-timestamp')[:20]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\django\db\models\query.py", line 1699, in order_by
+    obj.query.add_ordering(*field_names)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\django\db\models\sql\query.py", line 2242, in add_ordering
+    self.names_to_path(item.split(LOOKUP_SEP), self.model._meta)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\django\db\models\sql\query.py", line 1761, in names_to_path
+    raise FieldError(
+    ...<2 lines>...
+    )
+django.core.exceptions.FieldError: Cannot resolve keyword 'timestamp' into field. Choices are: algorithm_type, confidence_score, created_at, dicom_file, doctor, doctor_id, feature_importance, features_json, id, image_file, ip_address, is_outlier, is_reviewed, model_version, outlier_score, patient, patient_id, prediction_result, prediction_type, probability, report, review_notes, reviewed_at, reviewed_by, reviewed_by_id, risk_category, shap_values, updated_at, user_agent
+ERROR 2026-04-08 22:01:33,442 middleware 19580 19980 {"event": "exception_occurred", "exception_type": "FieldError", "exception_message": "Cannot resolve keyword 'timestamp' into field. Choices are: algorithm_type, confidence_score, created_at, dicom_file, doctor, doctor_id, feature_importance, features_json, id, image_file, ip_address, is_outlier, is_reviewed, model_version, outlier_score, patient, patient_id, prediction_result, prediction_type, probability, report, review_notes, reviewed_at, reviewed_by, reviewed_by_id, risk_category, shap_values, updated_at, user_agent", "method": "GET", "path": "/api/history/", "user": " (User)", "ip_address": "127.0.0.1"}
+Traceback (most recent call last):
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\rest_framework\views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\rest_framework\views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\rest_framework\views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\rest_framework\decorators.py", line 50, in handler
+    return func(*args, **kwargs)
+  File "C:\Users\Vedang Pujari\OneDrive\Desktop\CURAPREDICT\api\views.py", line 185, in prediction_history
+    logs = PredictionLog.objects.all().order_by('-timestamp')[:20]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\django\db\models\query.py", line 1699, in order_by
+    obj.query.add_ordering(*field_names)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\django\db\models\sql\query.py", line 2242, in add_ordering
+    self.names_to_path(item.split(LOOKUP_SEP), self.model._meta)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\django\db\models\sql\query.py", line 1761, in names_to_path
+    raise FieldError(
+    ...<2 lines>...
+    )
+django.core.exceptions.FieldError: Cannot resolve keyword 'timestamp' into field. Choices are: algorithm_type, confidence_score, created_at, dicom_file, doctor, doctor_id, feature_importance, features_json, id, image_file, ip_address, is_outlier, is_reviewed, model_version, outlier_score, patient, patient_id, prediction_result, prediction_type, probability, report, review_notes, reviewed_at, reviewed_by, reviewed_by_id, risk_category, shap_values, updated_at, user_agent
+INFO 2026-04-08 22:01:33,446 middleware 19580 19980 {"event": "request_completed", "method": "GET", "path": "/api/history/", "status_code": 500, "duration_ms": 12.01, "db_queries": 1, "user": " (User)", "ip_address": "127.0.0.1"}
+ERROR 2026-04-08 22:01:33,448 basehttp 19580 19980 "GET /api/history/ HTTP/1.1" 500 509
+INFO 2026-04-08 22:01:33,453 middleware 19580 19980 {"event": "request_received", "method": "GET", "path": "/api/history/", "query_string": "", "user": "AnonymousUser", "ip_address": "127.0.0.1", "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"}
+ERROR 2026-04-08 22:01:33,466 exceptions 19580 19980 Exception in prediction_history: Cannot resolve keyword 'timestamp' into field. Choices are: algorithm_type, confidence_score, created_at, dicom_file, doctor, doctor_id, feature_importance, features_json, id, image_file, ip_address, is_outlier, is_reviewed, model_version, outlier_score, patient, patient_id, prediction_result, prediction_type, probability, report, review_notes, reviewed_at, reviewed_by, reviewed_by_id, risk_category, shap_values, updated_at, user_agent
+Traceback (most recent call last):
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\rest_framework\decorators.py", line 50, in handler
+    return func(*args, **kwargs)
+  File "C:\Users\Vedang Pujari\OneDrive\Desktop\CURAPREDICT\api\views.py", line 185, in prediction_history
+    logs = PredictionLog.objects.all().order_by('-timestamp')[:20]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\django\db\models\query.py", line 1699, in order_by
+    obj.query.add_ordering(*field_names)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\django\db\models\sql\query.py", line 2242, in add_ordering
+    self.names_to_path(item.split(LOOKUP_SEP), self.model._meta)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\django\db\models\sql\query.py", line 1761, in names_to_path
+    raise FieldError(
+    ...<2 lines>...
+    )
+django.core.exceptions.FieldError: Cannot resolve keyword 'timestamp' into field. Choices are: algorithm_type, confidence_score, created_at, dicom_file, doctor, doctor_id, feature_importance, features_json, id, image_file, ip_address, is_outlier, is_reviewed, model_version, outlier_score, patient, patient_id, prediction_result, prediction_type, probability, report, review_notes, reviewed_at, reviewed_by, reviewed_by_id, risk_category, shap_values, updated_at, user_agent
+ERROR 2026-04-08 22:01:33,471 middleware 19580 19980 {"event": "exception_occurred", "exception_type": "FieldError", "exception_message": "Cannot resolve keyword 'timestamp' into field. Choices are: algorithm_type, confidence_score, created_at, dicom_file, doctor, doctor_id, feature_importance, features_json, id, image_file, ip_address, is_outlier, is_reviewed, model_version, outlier_score, patient, patient_id, prediction_result, prediction_type, probability, report, review_notes, reviewed_at, reviewed_by, reviewed_by_id, risk_category, shap_values, updated_at, user_agent", "method": "GET", "path": "/api/history/", "user": " (User)", "ip_address": "127.0.0.1"}
+Traceback (most recent call last):
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\rest_framework\views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\rest_framework\views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\rest_framework\views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\rest_framework\decorators.py", line 50, in handler
+    return func(*args, **kwargs)
+  File "C:\Users\Vedang Pujari\OneDrive\Desktop\CURAPREDICT\api\views.py", line 185, in prediction_history
+    logs = PredictionLog.objects.all().order_by('-timestamp')[:20]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\django\db\models\query.py", line 1699, in order_by
+    obj.query.add_ordering(*field_names)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\django\db\models\sql\query.py", line 2242, in add_ordering
+    self.names_to_path(item.split(LOOKUP_SEP), self.model._meta)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Vedang Pujari\AppData\Roaming\Python\Python314\site-packages\django\db\models\sql\query.py", line 1761, in names_to_path
+    raise FieldError(
+    ...<2 lines>...
+    )
+django.core.exceptions.FieldError: Cannot resolve keyword 'timestamp' into field. Choices are: algorithm_type, confidence_score, created_at, dicom_file, doctor, doctor_id, feature_importance, features_json, id, image_file, ip_address, is_outlier, is_reviewed, model_version, outlier_score, patient, patient_id, prediction_result, prediction_type, probability, report, review_notes, reviewed_at, reviewed_by, reviewed_by_id, risk_category, shap_values, updated_at, user_agent
+INFO 2026-04-08 22:01:33,483 middleware 19580 19980 {"event": "request_completed", "method": "GET", "path": "/api/history/", "status_code": 500, "duration_ms": 30.26, "db_queries": 1, "user": " (User)", "ip_address": "127.0.0.1"}
+ERROR 2026-04-08 22:01:33,488 basehttp 19580 19980 "GET /api/history/ HTTP/1.1" 500 509
+INFO 2026-04-08 22:02:32,360 basehttp 19580 19980 "OPTIONS /api/predict/ HTTP/1.1" 200 0
+INFO 2026-04-08 22:02:32,362 middleware 19580 19980 {"event": "request_received", "method": "POST", "path": "/api/predict/", "query_string": "", "user": "AnonymousUser", "ip_address": "127.0.0.1", "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"}
+INFO 2026-04-08 22:02:32,363 middleware 19580 19980 {"event": "request_completed", "method": "POST", "path": "/api/predict/", "status_code": 500, "duration_ms": 0.97, "db_queries": 0, "user": "AnonymousUser", "ip_address": "127.0.0.1"}
+ERROR 2026-04-08 22:02:32,365 basehttp 19580 19980 "POST /api/predict/ HTTP/1.1" 500 72
+INFO 2026-04-08 22:07:00,390 middleware 19580 19980 {"event": "request_received", "method": "GET", "path": "/api/me/", "query_string": "", "user": "AnonymousUser", "ip_address": "127.0.0.1", "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"}
+INFO 2026-04-08 22:07:00,397 middleware 19580 19980 {"event": "request_completed", "method": "GET", "path": "/api/me/", "status_code": 200, "duration_ms": 7.04, "db_queries": 1, "user": " (User)", "ip_address": "127.0.0.1"}
+INFO 2026-04-08 22:07:00,399 basehttp 19580 19980 "GET /api/me/ HTTP/1.1" 200 32
+INFO 2026-04-08 22:07:00,403 middleware 19580 19980 {"event": "request_received", "method": "GET", "path": "/api/me/", "query_string": "", "user": "AnonymousUser", "ip_address": "127.0.0.1", "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"}
+INFO 2026-04-08 22:07:00,412 middleware 19580 19980 {"event": "request_completed", "method": "GET", "path": "/api/me/", "status_code": 200, "duration_ms": 9.42, "db_queries": 1, "user": " (User)", "ip_address": "127.0.0.1"}
+INFO 2026-04-08 22:07:00,415 basehttp 19580 19980 "GET /api/me/ HTTP/1.1" 200 32
+INFO 2026-04-09 09:46:34,212 autoreload 18876 20940 Watching for file changes with StatReloader
